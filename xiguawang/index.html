@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>西瓜网官网_新鲜生鲜直供平台_社区团购优选</title>
+<meta name="description" content="西瓜网官网，专注生鲜水果直供与社区团购，产地直采、冷链配送、当日下单次日达，为家庭与餐饮客户提供新鲜可信赖的果蔬服务。">
+<meta name="keywords" content="西瓜网官网,生鲜直供,社区团购,水果配送">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --green-900:#0d4a34;
+  --green-700:#146c4a;
+  --green-500:#1fa46b;
+  --green-100:#e8f6ee;
+  --red-600:#e14b4b;
+  --ink:#1b2530;
+  --ink-2:#4a5866;
+  --ink-3:#8493a1;
+  --line:#dfe7ec;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(13,74,52,.08);
+  --shadow-lg:0 18px 46px rgba(13,74,52,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+:focus-visible{outline:3px solid var(--green-500);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+
+/* Header */
+.header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.5rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;letter-spacing:.02em;color:var(--green-900)}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;flex:none;
+  background:radial-gradient(circle at 32% 30%,#8ee6a9,#1fa46b 62%,#0d4a34);
+  position:relative;
+}
+.logo-mark::after{
+  content:"";position:absolute;inset:-6px -4px auto;height:10px;
+  background:conic-gradient(from 200deg,#2a9d5c,#146c4a,#2a9d5c);
+  clip-path:polygon(0 100%,50% 0,100% 100%);
+  opacity:.35;
+}
+.nav{margin-left:auto;display:flex;gap:1.4rem;align-items:center}
+.nav a{font-size:.95rem;color:var(--ink-2);font-weight:500;position:relative;padding:.2rem 0;transition:color .2s}
+.nav a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--green-500);transition:width .25s}
+.nav a:hover,.nav a:focus-visible{color:var(--green-700)}
+.nav a:hover::after,.nav a:focus-visible::after{width:100%}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.25rem;border-radius:999px;font-weight:600;font-size:.92rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--green-700),var(--green-500));color:#fff;box-shadow:0 8px 20px rgba(20,108,74,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(20,108,74,.34)}
+.btn-ghost{border:1.5px solid var(--line);color:var(--ink-2);background:#fff}
+.btn-ghost:hover{border-color:var(--green-500);color:var(--green-700)}
+.nav-toggle{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;padding:4.5rem 0 3.5rem;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% 8%,rgba(31,164,107,.16),transparent 60%),
+    radial-gradient(680px 380px at 4% 92%,rgba(225,75,75,.10),transparent 62%),
+    linear-gradient(180deg,#ffffff,#f2f9f5);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:600;
+  color:var(--green-700);background:var(--green-100);padding:.4rem .95rem;border-radius:999px;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green-500)}
+h1{font-size:clamp(1.85rem,4vw,3rem);line-height:1.25;letter-spacing:-.01em;margin:1.1rem 0 .9rem;font-weight:800}
+h1 .hl{color:var(--green-700)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.6rem;color:var(--green-900);font-weight:800;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:26px;box-shadow:var(--shadow-lg);aspect-ratio:4/3.4;object-fit:cover}
+.badge-float{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:16px;
+  padding:.75rem 1.05rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;
+  border:1px solid var(--line);
+}
+.badge-float b{color:var(--green-700);font-size:1.05rem}
+.badge-float small{display:block;color:var(--ink-3);font-size:.75rem}
+
+/* Section base */
+section{padding:4.2rem 0}
+.sec-head{max-width:44rem;margin-bottom:2.4rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:800;letter-spacing:-.01em}
+.sec-head p{color:var(--ink-2);margin-top:.7rem;font-size:.98rem}
+.tagline{font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--green-500);text-transform:uppercase}
+
+/* Cards / grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c8e6d5}
+.card .icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--green-100);color:var(--green-700);font-size:1.25rem;font-weight:800;
+  margin-bottom:.95rem;
+}
+.card h3{font-size:1.06rem;margin-bottom:.5rem;font-weight:700}
+.card p{font-size:.93rem;color:var(--ink-2)}
+
+/* Product filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;color:var(--ink-2);font-weight:500;transition:.2s;
+}
+.chip:hover{border-color:var(--green-500);color:var(--green-700)}
+.chip.active{background:var(--green-700);border-color:var(--green-700);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .3rem .3rem 1rem}
+.search-box input{border:none;outline:none;font-size:.88rem;width:190px;background:transparent;color:var(--ink)}
+.search-box button{background:var(--green-700);color:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.84rem;font-weight:600}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.product:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.product img{aspect-ratio:16/11;object-fit:cover}
+.product-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.product-body h3{font-size:1rem;font-weight:700}
+.product-body .desc{font-size:.85rem;color:var(--ink-2);flex:1}
+.price-row{display:flex;align-items:center;justify-content:space-between;margin-top:.3rem}
+.price{color:var(--red-600);font-weight:800;font-size:1.05rem}
+.price small{color:var(--ink-3);font-weight:400;font-size:.75rem}
+.act-row{display:flex;gap:.5rem;margin-top:.6rem}
+.mini{
+  flex:1;text-align:center;font-size:.8rem;font-weight:600;padding:.45rem 0;border-radius:10px;
+  border:1px solid var(--line);color:var(--ink-2);transition:.2s;
+}
+.mini:hover{border-color:var(--green-500);color:var(--green-700);background:var(--green-100)}
+.mini.liked{background:#ffeef0;border-color:#f4b9c0;color:var(--red-600)}
+.mini.saved{background:var(--green-100);border-color:#a8dcc0;color:var(--green-700)}
+.empty-tip{display:none;text-align:center;padding:2.5rem;color:var(--ink-3);font-size:.95rem}
+
+/* Timeline */
+.timeline{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.3rem}
+.step b{display:block;font-size:.75rem;letter-spacing:.14em;color:var(--green-500);margin-bottom:.55rem}
+.step h3{font-size:1rem;margin-bottom:.45rem}
+.step p{font-size:.88rem;color:var(--ink-2)}
+
+/* Quote / News */
+.news-list{display:grid;gap:1.1rem}
+.news{
+  display:grid;grid-template-columns:132px 1fr;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.news:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.news img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:11px}
+.news h3{font-size:1rem;margin-bottom:.35rem}
+.news p{font-size:.88rem;color:var(--ink-2)}
+.news time{font-size:.76rem;color:var(--ink-3);letter-spacing:.04em}
+
+/* FAQ */
+.faq{display:grid;gap:.85rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1.05rem 1.3rem;text-align:left;font-weight:600;font-size:.98rem;color:var(--ink);
+}
+.faq-q:hover{color:var(--green-700)}
+.faq-q .plus{flex:none;width:22px;height:22px;position:relative;transition:transform .25s}
+.faq-q .plus::before,.faq-q .plus::after{
+  content:"";position:absolute;background:var(--green-600,#146c4a);border-radius:2px;
+}
+.faq-q .plus::before{inset:10px 0 auto;height:2px}
+.faq-q .plus::after{inset:0 10px auto;width:2px;height:22px}
+.faq-item.open .plus{transform:rotate(135deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.3rem 1.15rem;font-size:.92rem;color:var(--ink-2)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--green-900),var(--green-700) 60%,#1fa46b);
+  color:#fff;border-radius:26px;padding:3rem 2.5rem;position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-60px;top:-80px;width:280px;height:280px;
+  border-radius:50%;background:rgba(255,255,255,.08);
+}
+.cta-band h2{font-size:clamp(1.35rem,2.6vw,1.9rem);font-weight:800}
+.cta-band p{color:rgba(255,255,255,.82);margin:.75rem 0 1.6rem;max-width:38em;font-size:.95rem}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--green-700)}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.75rem;position:relative;z-index:1}
+.cta-band .btn-primary{background:#fff;color:var(--green-700);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+
+/* Footer */
+.footer{background:#0d2f24;color:#b9cdc5;padding:3.2rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;font-weight:700}
+.footer a,.footer li{font-size:.87rem;line-height:2;list-style:none;transition:color .2s}
+.footer a:hover{color:#7fe0a8}
+.footer .logo{color:#fff;margin-bottom:.8rem}
+.footer-desc{font-size:.86rem;max-width:26em;line-height:1.9}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.8rem;color:#7d968d;
+}
+.copy-btn{
+  background:rgba(255,255,255,.1);color:#cfe6dc;border-radius:8px;padding:.28rem .7rem;font-size:.78rem;
+}
+.copy-btn:hover{background:rgba(255,255,255,.2)}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#0d2f24;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;z-index:150;display:grid;place-items:center;
+  background:rgba(13,47,36,.55);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:.25s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-panel{
+  background:#fff;border-radius:20px;padding:1.9rem;width:min(460px,90%);box-shadow:var(--shadow-lg);
+  transform:translateY(12px);transition:.25s;
+}
+.modal.show .modal-panel{transform:translateY(0)}
+.modal-panel h3{font-size:1.15rem;margin-bottom:.8rem}
+.modal-panel p{font-size:.9rem;color:var(--ink-2)}
+.modal-panel input{
+  width:100%;margin-top:1rem;padding:.7rem .95rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.9rem;font-family:inherit;outline:none;
+}
+.modal-panel input:focus{border-color:var(--green-500)}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.3rem}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--green-700);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-visual{max-width:560px}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 6%;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  .nav.open{max-height:340px;padding:.8rem 6% 1.2rem}
+  .nav a{padding:.7rem 0;border-bottom:1px solid var(--line)}
+  .nav a:last-of-type{border-bottom:none}
+  .nav-toggle{display:block;margin-left:auto;order:3}
+  .header-inner{position:relative}
+  .nav .btn{margin-top:.8rem}
+  .grid-3,.grid-4{grid-template-columns:1fr}
+  .step,.news{grid-template-columns:1fr}
+  .news{grid-template-columns:96px 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero{padding:3rem 0 2.4rem}
+  .hero-stats{gap:1.4rem}
+  .cta-band{padding:2.2rem 1.4rem;border-radius:20px}
+  section{padding:3rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="西瓜网官网 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      西瓜网官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#advantage">核心优势</a>
+      <a href="#products">在售果品</a>
+      <a href="#chain">直供链路</a>
+      <a href="#news">行业资讯</a>
+      <a href="#faq">常见问题</a>
+      <a class="btn btn-primary" href="#cta">立即下单</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">产地直采 · 冷链当日发</span>
+        <h1>西瓜网官网，让每一颗<span class="hl">新鲜西瓜</span>从田间直达餐桌</h1>
+        <p class="lead">西瓜网官网是面向家庭与餐饮客户的生鲜水果直供平台，覆盖西瓜、甜瓜、柑橘与应季蔬果。我们坚持基地直采、分级筛选、全程冷链，把损耗压到最低，把价格与鲜度同时留给用户。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看本季果品</a>
+          <a class="btn btn-ghost" href="#chain">了解直供链路</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>280+</strong><span>合作种植基地</span></div>
+          <div><strong>36 h</strong><span>产地到仓平均时效</span></div>
+          <div><strong>98.4%</strong><span>签收新鲜度好评</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=900&q=80" alt="西瓜网官网基地直采的翠绿条纹西瓜整齐码放在田间" loading="eager" width="900" height="760">
+        <div class="badge-float">
+          <b>次日达</b>
+          <small>全国 220 城覆盖<br>支持到货签收</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="advantage">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Why Watermelon</span>
+        <h2>为什么选择西瓜网官网直供</h2>
+        <p>我们不做中间商加价，也不做低价陷阱。从选种、种植、采摘到分拣包装，西瓜网官网把每一个决定鲜度的环节都握在自己手里。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>基地直采</h3>
+          <p>与宁夏、海南、山东等主产区基地签订长期订单，按成熟度分批采收，避免长期仓储造成的糖度流失。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>分级严选</h3>
+          <p>每一批西瓜经过外形、纹理、重量与敲击声四道人工加机器复核，按果径与糖度分为家庭装与商超装。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>全程冷链</h3>
+          <p>采后 2 小时内预冷入库，运输车厢恒温 4 至 8 摄氏度，减少温差波动带来的表皮失水与口感下降。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>坏果包赔</h3>
+          <p>签收 24 小时内提供照片即可申请售后，客服在线响应，坏果按比例退款或补发，不让用户承担试错成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Seasonal Pick</span>
+        <h2>本季在售果品</h2>
+        <p>支持标签筛选与关键词搜索，输入品种或产地名称即可快速定位。价格随产区供应节奏浮动，下单前请以结算页为准。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="西瓜">西瓜</button>
+        <button class="chip" data-cat="甜瓜">甜瓜</button>
+        <button class="chip" data-cat="柑橘">柑橘</button>
+        <button class="chip" data-cat="蔬果">蔬果</button>
+        <div class="search-box">
+          <input type="search" id="productSearch" placeholder="搜索品种或产地" aria-label="搜索果品">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-4" id="productGrid">
+
+        <article class="product" data-cat="西瓜" data-key="宁夏 麒麟 西瓜 沙瓤">
+          <img src="https://images.unsplash.com/photo-1563114773-84221bd62daa?auto=format&fit=crop&w=700&q=80" alt="宁夏麒麟西瓜切开露出红瓤果肉" loading="lazy" width="700" height="480">
+          <div class="product-body">
+            <h3>宁夏麒麟西瓜</h3>
+            <p class="desc">沙壤土昼夜温差大，糖度稳定在 12 度以上，皮薄瓤脆，单个约 5 至 7 斤。</p>
+            <div class="price-row">
+              <span class="price">¥39.9 <small>/个</small></span>
+              <span class="desc" style="flex:none">当日发</span>
+            </div>
+            <div class="act-row">
+              <button class="mini like-btn" data-like="1286">赞 <span>1286</span></button>
+              <button class="mini save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="西瓜" data-key="海南 黑美人 西瓜 小果">
+          <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=700&q=80" alt="西瓜网官网海南黑美人西瓜整果与切片摆盘" loading="lazy" width="700" height="480">
+          <div class="product-body">
+            <h3>海南黑美人西瓜</h3>
+            <p class="desc">果形小巧易存放，深色脆瓤含水量足，适合两三人家庭一次吃完。</p>
+            <div class="price-row">
+              <span class="price">¥26.8 <small>/个</small></span>
+              <span class="desc" style="flex:none">次日达</span>
+            </div>
+            <div class="act-row">
+              <button class="mini like-btn" data-like="942">赞 <span>942</span></button>
+              <button class="mini save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="甜瓜" data-key="新疆 哈密瓜 蜜瓜 甜瓜">
+          <img src="https://images.unsplash.com/photo-1571575173700-afb9492e6a50?auto=format&fit=crop&w=700&q=80" alt="新疆哈密瓜切块展示橙黄色果肉" loading="lazy" width="700" height="480">
+          <div class="product-body">
+            <h3>新疆哈密瓜</h3>
+            <p class="desc">日照充足，果肉橙黄细腻，香气浓郁，切块后冷藏风味更佳。</p>
+            <div class="price-row">
+              <span class="price">¥58.0 <small>/箱</small></span>
+              <span class="desc" style="flex:none">顺丰发货</span>
+            </div>
+            <div class="act-row">
+              <button class="mini like-btn" data-like="731">赞 <span>731</span></button>
+              <button class="mini save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="柑橘" data-key="江西 赣南脐橙 柑橘 橙">
+          <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?auto=format&fit=crop&w=700&q=80" alt="赣南脐橙堆放在竹筐中表皮油亮" loading="lazy" width="700" height="480">
+          <div class="product-body">
+            <h3>赣南脐橙</h3>
+            <p class="desc">果皮薄、化渣率高，酸甜比例均衡，适合榨汁与日常鲜食。</p>
+            <div class="price-row">
+              <span class="price">¥45.6 <small>/5斤</small></span>
+              <span class="desc" style="flex:none">产地直发</span>
+            </div>
+            <div class="act-row">
+              <button class="mini like-btn" data-like="1103">赞 <span>1103</span></button>
+              <button class="mini save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="蔬果" data-key="山东 水果 黄瓜 蔬果">
+          <img src="https://images.unsplash.com/photo-1607305387299-a3d9611cd469?auto=format&fit=crop&w=700&q=80" alt="山东基地采摘的水果黄瓜表面带刺" loading="lazy" width="700" height="480">
+          <div class="product-body">
+            <h3>山东水果黄瓜</h3>
+            <p class="desc">顶花带刺，脆甜多汁可直接生食，冷链快速入锅不失水分。</p>
+            <div class="price-row">
+              <span class="price">¥19.9 <small>/2斤</small></span>
+              <span class="desc" style="flex:none">当日发</span>
+            </div>
+            <div class="act-row">
+              <button class="mini like-btn" data-like="508">赞 <span>508</span></button>
+              <button class="mini save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="西瓜" data-key="云南 小玉 西瓜 冰糖心">
+          <img src="https://images.unsplash.com/photo-1529245856630-f4853233d2ea?auto=format&fit=crop&w=700&q=80" alt="云南小玉西瓜切片堆叠展示红色果肉" loading="lazy" width="700" height="480">
+          <div class="product-body">
+            <h3>云南小玉西瓜</h3>
+            <p class="desc">皮极薄、籽少肉厚，单果 3 至 4 斤，适合切块与家庭分享。</p>
+            <div class="price-row">
+              <span class="price">¥29.9 <small>/个</small></span>
+              <span class="desc" style="flex:none">次日达</span>
+            </div>
+            <div class="act-row">
+              <button class="mini like-btn" data-like="865">赞 <span>865</span></button>
+              <button class="mini save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="甜瓜" data-key="甘肃 白兰瓜 甜瓜 蜜">
+          <img src="https://images.unsplash.com/photo-1533630018501-1c3c4f6f4c25?auto=format&fit=crop&w=700&q=80" alt="甘肃白兰瓜摆在木质桌面上" loading="lazy" width="700" height="480">
+          <div class="product-body">
+            <h3>甘肃白兰瓜</h3>
+            <p class="desc">香味清冽、口感绵软，适合搭配酸奶或冰镇后直接切食。</p>
+            <div class="price-row">
+              <span class="price">¥36.0 <small>/2个</small></span>
+              <span class="desc" style="flex:none">产地直发</span>
+            </div>
+            <div class="act-row">
+              <button class="mini like-btn" data-like="402">赞 <span>402</span></button>
+              <button class="mini save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="柑橘" data-key="四川 春见 粑粑柑 柑橘">
+          <img src="https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=700&q=80" alt="四川春见粑粑柑剥开露出饱满果瓣" loading="lazy" width="700" height="480">
+          <div class="product-body">
+            <h3>四川春见粑粑柑</h3>
+            <p class="desc">易剥皮，果肉颗粒饱满，无渣少酸，寒冷季节的清爽选择。</p>
+            <div class="price-row">
+              <span class="price">¥52.0 <small>/5斤</small></span>
+              <span class="desc" style="flex:none">冷链发出</span>
+            </div>
+            <div class="act-row">
+              <button class="mini like-btn" data-like="973">赞 <span>973</span></button>
+              <button class="mini save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的果品，请尝试其他关键词，或点击“全部”查看本季完整清单。</p>
+    </div>
+  </section>
+
+  <section id="chain">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Supply Chain</span>
+        <h2>一颗瓜的四段旅程</h2>
+        <p>西瓜网官网把供应链拆成四段可追踪的节点，每一段都有明确的时间要求与品控标准，运输全程可查。</p>
+      </div>
+      <div class="timeline">
+        <article class="step">
+          <b>STEP 01</b>
+          <h3>田间定熟</h3>
+          <p>农艺师按授粉日期与糖度检测确定采收窗口，避免过早采摘导致口感发木。</p>
+        </article>
+        <article class="step">
+          <b>STEP 02</b>
+          <h3>采后预冷</h3>
+          <p>采后两小时内进入田间预冷站，快速带走田间热，为后续冷链运输打好基础。</p>
+        </article>
+        <article class="step">
+          <b>STEP 03</b>
+          <h3>分选包装</h3>
+          <p>按果径与外观分级，使用蜂窝缓冲垫与透气箱体，减少运输途中的磕碰损耗。</p>
+        </article>
+        <article class="step">
+          <b>STEP 04</b>
+          <h3>末端签收</h3>
+          <p>城市仓分拣后由专车配送，支持到货验收与拍照留档，坏果售后流程同步开启。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Industry Notes</span>
+        <h2>行业资讯与选购解析</h2>
+        <p>来自产区一线与消费端观察的记录，帮助用户判断季节、价格与品质的变化节奏。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=400&q=80" alt="夏季西瓜大量上市时田间装筐场景" loading="lazy" width="400" height="300">
+          <div>
+            <time datetime="2026-12-18">2026年12月18日</time>
+            <h3>南方产区补位，冬春西瓜供应节奏趋于平稳</h3>
+            <p>海南与云南的冬季瓜陆续进入采收期，西瓜网官网同步更新发货时效。相较上月，主推品种价格小幅回落，家庭装规格更受欢迎。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?auto=format&fit=crop&w=400&q=80" alt="柑橘类水果分级分拣流水线作业" loading="lazy" width="400" height="300">
+          <div>
+            <time datetime="2026-12-09">2026年12月9日</time>
+            <h3>柑橘分级标准升级，化渣率成为核心指标</h3>
+            <p>平台在原有外观分级基础上增加口感抽检，把化渣率与糖酸比纳入商超装准入条件，减少“看着好、吃着酸”的体验落差。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1563114773-84221bd62daa?auto=format&fit=crop&w=400&q=80" alt="冷库内整齐码放的西瓜保温箱" loading="lazy" width="400" height="300">
+          <div>
+            <time datetime="2026-11-26">2026年11月26日</time>
+            <h3>冷链预冷环节前移，运输损耗率继续下降</h3>
+            <p>通过在产区增设预冷站点，采摘到入库的时间进一步缩短。西瓜网官网数据显示，冬季长距离线路的坏果率已降至历史低位。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">FAQ</span>
+        <h2>常见问题</h2>
+        <p>下单前关注较多的问题整理如下，点击即可展开查看详细说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">西瓜网官网的发货时效如何计算？<span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><p>多数在售果品支持当日下单、次日达，偏远区域可能延长一日。结算页会按收货地址给出预计送达时间，遇到极端天气会提前公告调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收到坏果该怎么申请售后？<span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><p>签收 24 小时内拍摄果品与快递面单同框照片，通过订单页提交申请即可。审核通过后按坏果比例退款，或在下一次订单中补发对应数量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">同一批西瓜为什么大小会有差异？<span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><p>西瓜为自然生长作物，单果重量存在合理浮动。平台按重量区间分档标注，并在商品详情中说明浮动范围，避免用户误解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否支持企业或餐饮客户批量采购？<span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><p>支持。西瓜网官网为企业客户提供周配与月配方案，可按品类、规格与到货时间定制，配送范围与结算方式由专属顾问对接确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">价格为什么随季节变化？<span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><p>生鲜价格主要由产区天气、成熟批次与运输成本决定。旺季供应充足时价格下行，淡季需要长距离调运，成本相应上升，平台会尽量平缓波动。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>从产地把鲜度带回家</h2>
+        <p>无论是一次家庭尝鲜，还是餐饮门店的长期供应，西瓜网官网都能提供稳定规格与可追溯的果品来源。留下联系方式，专属顾问会在工作时间内回复。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openModal">预约采购顾问</button>
+          <a class="btn btn-ghost" href="#products">先看看在售清单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="logo-mark" aria-hidden="true"></span>西瓜网官网</div>
+        <p class="footer-desc">西瓜网官网专注生鲜水果产地直供与社区团购，提供西瓜、甜瓜、柑橘及应季蔬果的分级、冷链与售后一体化服务。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#advantage">核心优势</a></li>
+          <li><a href="#products">在售果品</a></li>
+          <li><a href="#chain">直供链路</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">售后与赔付</a></li>
+          <li><a href="#cta">企业采购</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><button class="copy-btn" id="copyLink">复制当前链接</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>客服时间：每日 08:30 - 21:00</li>
+          <li>服务邮箱：service@xiguawang.example</li>
+          <li>仓配范围：全国 220 城</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 西瓜网官网 · 新鲜水果直供平台</span>
+      <span>产地直采 · 全程冷链 · 坏果包赔</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">预约采购顾问</h3>
+    <p>请留下联系邮箱或手机号，我们会在一个工作日内与您确认品类、规格与到货时间。</p>
+    <input type="text" id="modalInput" placeholder="例如：13800000000 或 you@example.com" aria-label="联系方式">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel">稍后再说</button>
+      <button class="btn btn-primary" id="modalSubmit">提交预约</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"西瓜网官网",
+  "url":"https://www.xiguawang.example/",
+  "description":"西瓜网官网，专注生鲜水果直供与社区团购，产地直采、冷链配送、坏果包赔。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"西瓜网官网",
+    "url":"https://www.xiguawang.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var products = Array.prototype.slice.call(document.querySelectorAll('.product'));
+  var searchInput = document.getElementById('productSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    products.forEach(function(p){
+      var catOk = (currentCat === 'all') || (p.dataset.cat === currentCat);
+      var keyOk = kw === '' || p.dataset.key.toLowerCase().indexOf(kw) > -1 || p.querySelector('h3').textContent.toLowerCase().indexOf(kw) > -1;
+      var show = catOk && keyOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+    if(visible === 0 && kw !== ''){ toast('未找到匹配果品，请换个关键词试试'); }
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentCat = c.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    toast('已按关键词筛选在售果品');
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var span = btn.querySelector('span');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.like, 10);
+      span.textContent = liked ? (base + 1) : base;
+      toast(liked ? '已点赞这份新鲜' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入收藏清单' : '已移出收藏清单');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 复制链接 Toast */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); })
+      .catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('链接已准备：' + url.slice(0, 40));
+    }
+  });
+
+  /* 预约弹窗 */
+  var modal = document.getElementById('modal');
+  var modalInput = document.getElementById('modalInput');
+  function openModal(){ modal.classList.add('show'); setTimeout(function(){ modalInput.focus(); }, 200); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('openModal').addEventListener('click', openModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    var v = modalInput.value.trim();
+    if(!v){ toast('请先填写联系方式'); modalInput.focus(); return; }
+    closeModal();
+    modalInput.value = '';
+    toast('预约已提交，顾问将尽快与您联系');
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+</body>
+</html>
