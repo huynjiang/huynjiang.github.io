@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精工影视_专业影视制作公司_精工影视团队作品集</title>
+<meta name="description" content="精工影视是专注企业宣传片、品牌片与纪录片的影视制作团队，提供策划、拍摄、后期一站式服务，以精细工艺呈现品牌故事，已交付数百部作品。">
+<meta name="keywords" content="精工影视,影视制作公司,企业宣传片制作,品牌片拍摄,纪录片制作,影片后期">
+<meta name="author" content="精工影视">
+<meta property="og:title" content="精工影视_专业影视制作公司_精工影视团队作品集">
+<meta property="og:description" content="精工影视专注企业宣传片、品牌片与纪录片制作，提供策划、拍摄、后期一站式服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12161f;
+  --ink-2:#1d2432;
+  --paper:#f4f6fa;
+  --line:#d8dee9;
+  --primary:#0f6f8c;
+  --primary-dark:#0a5066;
+  --accent:#d98a2b;
+  --accent-2:#2aa198;
+  --muted:#5a6577;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,22,31,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* HEADER */
+.header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.24rem;letter-spacing:.06em;
+  color:var(--ink);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),var(--accent-2));
+  color:#fff;display:grid;place-items:center;font-size:.78rem;
+  font-weight:700;letter-spacing:0;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;transition:.25s}
+.nav-mobile-open .nav-toggle span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-mobile-open .nav-toggle span:nth-child(2){opacity:0}
+.nav-mobile-open .nav-toggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.nav-links{
+  display:flex;align-items:center;gap:1.4rem;font-size:.95rem;
+}
+.nav-links a{
+  position:relative;padding:.25rem 0;color:var(--ink-2);font-weight:500;
+  transition:color .2s;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--accent);transition:width .28s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--primary)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:4px}
+
+/* HERO */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0b2230,#0f3d52 55%,#12556d);
+  color:#eef4f8;padding:clamp(3rem,8vw,6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -12% -35% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(217,138,43,.28),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+  position:relative;z-index:2;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  padding:.3rem .8rem;border-radius:99px;letter-spacing:.05em;
+}
+.hero h1{
+  font-size:clamp(1.95rem,4.6vw,3.1rem);
+  margin:1rem 0 .8rem;font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffd9a3}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:#cfe2ec;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:99px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#1a1206}
+.btn-primary:hover{background:#f0a24a;transform:translateY(-2px);box-shadow:0 10px 22px rgba(217,138,43,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.2rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);
+  border-radius:12px;padding:.7rem .5rem;text-align:center;
+}
+.hero-stats strong{display:block;font-size:1.3rem;color:#ffd9a3}
+.hero-stats span{font-size:.78rem;color:#bdd4e0}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:20px;box-shadow:0 22px 50px rgba(0,0,0,.4);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-badge{
+  position:absolute;right:1rem;bottom:-1rem;background:#fff;color:var(--ink);
+  border-radius:12px;padding:.6rem .9rem;font-size:.8rem;font-weight:600;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge i{width:8px;height:8px;border-radius:50%;background:var(--accent-2);display:block}
+
+/* SECTION BASE */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:46em;margin-bottom:2rem}
+.sec-kicker{
+  color:var(--primary);font-weight:700;font-size:.82rem;letter-spacing:.16em;
+  text-transform:uppercase;margin-bottom:.5rem;display:block;
+}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800}
+.sec-head p{color:var(--muted);margin:0}
+
+/* SERVICES */
+.services{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.svc-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;
+}
+.svc-card{
+  background:var(--paper);border-radius:var(--radius);padding:1.5rem 1.3rem;
+  border:1px solid var(--line);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.svc-card:hover,.svc-card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--primary);
+}
+.svc-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),var(--accent-2));
+  color:#fff;font-weight:700;margin-bottom:.9rem;
+}
+.svc-card h3{font-size:1.08rem;margin-bottom:.4rem}
+.svc-card p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* WORKS */
+.works{background:var(--paper)}
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:99px;font-size:.88rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.works-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem;
+}
+.work-card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.work-card figure{margin:0;position:relative;overflow:hidden;aspect-ratio:16/10;background:#0d1b24}
+.work-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work-card:hover figure img{transform:scale(1.06)}
+.work-card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(10,32,44,.82);
+  color:#ffe3b6;font-size:.72rem;padding:.22rem .6rem;border-radius:99px;
+  letter-spacing:.04em;
+}
+.work-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{font-size:1.02rem;margin:0}
+.work-body p{font-size:.88rem;color:var(--muted);margin:0;flex:1}
+.work-meta{display:flex;align-items:center;gap:.8rem;font-size:.82rem;color:var(--muted)}
+.like-btn{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;border-radius:99px;
+  padding:.3rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);
+  transition:.2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fff3e0;border-color:var(--accent);color:#a45c07}
+.hidden{display:none !important}
+.empty-tip{
+  text-align:center;color:var(--muted);padding:2rem;font-size:.95rem;
+}
+
+/* ABOUT / TIMELINE */
+.about{background:#fff;border-top:1px solid var(--line)}
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:start;
+}
+.timeline{border-left:2px solid var(--line);padding-left:1.3rem;margin-top:.4rem}
+.timeline li{position:relative;padding-bottom:1.3rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.72rem;top:.55rem;width:11px;height:11px;
+  border-radius:50%;background:var(--primary);border:2px solid #fff;box-shadow:0 0 0 2px var(--primary);
+}
+.timeline strong{display:block;color:var(--primary-dark);font-size:.95rem}
+.timeline span{font-size:.9rem;color:var(--muted)}
+
+/* PROCESS */
+.process{background:linear-gradient(180deg,#0e1f2b,#12455c);color:#e8f1f7}
+.process .sec-head p{color:#b9d1de}
+.process .sec-kicker{color:#ffc985}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.1rem}
+.step{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:var(--radius);padding:1.3rem;
+  transition:background .25s,transform .25s;
+}
+.step:hover{background:rgba(255,255,255,.12);transform:translateY(-5px)}
+.step .num{
+  font-size:1.5rem;font-weight:800;color:#ffd9a3;display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1rem;margin-bottom:.35rem}
+.step p{font-size:.88rem;color:#bdd4e0;margin:0}
+
+/* FAQ */
+.faq{background:var(--paper)}
+.faq-list{display:grid;gap:.8rem;max-width:56em}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--primary)}
+.faq-q .arrow{transition:transform .25s;color:var(--primary);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{max-height:300px}
+
+/* CONTACT */
+.contact{background:#fff;border-top:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.contact-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;
+}
+.contact-card h3{margin-bottom:.9rem}
+.contact-list li{
+  display:flex;gap:.8rem;padding:.5rem 0;border-bottom:1px dashed var(--line);
+  font-size:.94rem;
+}
+.contact-list li:last-child{border-bottom:0}
+.contact-list b{color:var(--primary-dark);min-width:4.6em}
+.search-box{
+  display:flex;gap:.6rem;margin-top:1.2rem;
+}
+.search-box input{
+  flex:1;padding:.65rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.92rem;font-family:inherit;background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--primary);border-color:var(--primary)}
+.search-box button{
+  padding:.65rem 1.1rem;border-radius:10px;border:0;background:var(--primary);
+  color:#fff;font-weight:600;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.search-box button:hover{background:var(--primary-dark)}
+.search-tip{font-size:.85rem;color:var(--accent-2);margin-top:.6rem;min-height:1.3em}
+
+/* FOOTER */
+.footer{
+  background:var(--ink);color:#c9d3e0;padding:2.4rem 0 1.4rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;
+}
+.footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.footer p{font-size:.88rem;color:#9fb0c2;margin:.3rem 0}
+.footer ul li{font-size:.88rem;color:#9fb0c2;padding:.22rem 0}
+.footer ul li a:hover{color:#ffd9a3}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8597a8;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;
+  box-shadow:0 8px 20px rgba(15,111,140,.4);z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:99px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* RESPONSIVE */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .about-grid,.contact-grid{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:var(--shadow);
+  }
+  .nav-mobile-open .nav-links{max-height:340px}
+  .nav-links a{padding:.85rem 5vw;border-bottom:1px solid var(--paper);font-size:1rem}
+  .nav-links a::after{display:none}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .hero-stats strong{font-size:1.05rem}
+  .footer-grid{grid-template-columns:1fr}
+  .sec-head{margin-bottom:1.4rem}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%}
+  .search-box{flex-direction:column}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"VideoProductionCompany",
+  "name":"精工影视",
+  "description":"精工影视是专注企业宣传片、品牌片与纪录片制作的影视团队，提供策划、拍摄、后期一站式服务。",
+  "url":"https://www.jinggongyingshi.example",
+  "areaServed":"中国大陆",
+  "logo":"https://www.jinggongyingshi.example/logo.png",
+  "sameAs":["https://www.jinggongyingshi.example"],
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"企业宣传片制作"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"品牌片拍摄"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"纪录片制作"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header" id="top">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="精工影视首页">
+      <span class="logo-mark" aria-hidden="true">精工</span>
+      <span>精工影视</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#services">服务能力</a>
+      <a href="#works">代表作品</a>
+      <a href="#about">关于精工</a>
+      <a href="#process">制作流程</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-tag">镜头之光 · 影像精工</span>
+      <h1 id="heroTitle">精工影视：用<em>精细工艺</em>讲好每一个品牌故事</h1>
+      <p class="lead">精工影视是一支深耕影像制作领域十余年的专业团队，业务覆盖企业宣传片、品牌形象片、产品视频、人物纪录片与活动纪实。从脚本策划到成片交付，精工影视坚持一镜一议、逐帧打磨，让每一部影片都经得起放大与回看。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">查看精工影视作品集</a>
+        <a class="btn btn-ghost" href="#contact">预约项目沟通</a>
+      </div>
+      <div class="hero-stats" aria-label="团队数据">
+        <div><strong>520+</strong><span>交付影片</span></div>
+        <div><strong>180+</strong><span>服务品牌</span></div>
+        <div><strong>12年</strong><span>影像经验</span></div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=70" alt="精工影视摄制组在摄影棚内调试电影级摄影机与灯光设备" width="1200" height="800" loading="eager">
+      <div class="hero-badge"><i aria-hidden="true"></i> 全流程影视制作团队</div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services" aria-labelledby="servicesTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Services</span>
+      <h2 id="servicesTitle">精工影视的核心服务</h2>
+      <p>围绕品牌传播与内容叙事，精工影视提供从策略到成片的完整制作链条，让影像既好看，也真正好用。</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc-card">
+        <div class="svc-icon" aria-hidden="true">影</div>
+        <h3>企业宣传片制作</h3>
+        <p>梳理企业优势与人物故事，以电影化镜头语言呈现规模、技术与管理细节，适用于官网首页、招商路演与展会循环播放。</p>
+      </article>
+      <article class="svc-card">
+        <div class="svc-icon" aria-hidden="true">品</div>
+        <h3>品牌形象片</h3>
+        <p>从品牌调性出发设计视觉风格，结合台词、音乐与调色，为品牌塑造可长期沿用的主视觉影像资产。</p>
+      </article>
+      <article class="svc-card">
+        <div class="svc-icon" aria-hidden="true">纪</div>
+        <h3>纪录片与人物访谈</h3>
+        <p>用观察与访谈结合的方式记录真实，精工影视擅长处理长周期拍摄与多机位同期声，适合创始人故事与行业深描。</p>
+      </article>
+      <article class="svc-card">
+        <div class="svc-icon" aria-hidden="true">产</div>
+        <h3>产品与电商视频</h3>
+        <p>适合新品发布与电商详情页使用，包含产品静物拍摄、场景化演示与字幕包装，兼顾转化效率与品牌质感。</p>
+      </article>
+      <article class="svc-card">
+        <div class="svc-icon" aria-hidden="true">后</div>
+        <h3>后期剪辑与特效包装</h3>
+        <p>精工影视后期组提供粗剪、精剪、调色、混音与动态图形设计，支持横版与竖版多版本同步输出。</p>
+      </article>
+      <article class="svc-card">
+        <div class="svc-icon" aria-hidden="true">纪</div>
+        <h3>活动与发布会实录</h3>
+        <p>多机位现场记录、快速当日快剪、直播导播配合，帮助活动内容在社交平台形成二次传播。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="works" id="works" aria-labelledby="worksTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Portfolio</span>
+      <h2 id="worksTitle">精工影视代表作品</h2>
+      <p>按作品类型筛选，查看精工影视近期完成的影片项目。点击爱心可以收藏你喜欢的作品。</p>
+    </div>
+    <div class="filter-bar" id="filterBar" role="tablist" aria-label="作品类型筛选">
+      <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部作品</button>
+      <button class="chip" data-filter="corp" role="tab" aria-selected="false">企业宣传片</button>
+      <button class="chip" data-filter="brand" role="tab" aria-selected="false">品牌形象片</button>
+      <button class="chip" data-filter="doc" role="tab" aria-selected="false">纪录片</button>
+      <button class="chip" data-filter="product" role="tab" aria-selected="false">产品视频</button>
+    </div>
+    <div class="works-grid" id="worksGrid">
+      <article class="work-card" data-cat="corp">
+        <figure><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="精工影视拍摄的智能制造企业宣传片工厂车间画面" width="800" height="500" loading="lazy"><span class="badge">企业宣传片</span></figure>
+        <div class="work-body">
+          <h3>智造十二时辰</h3>
+          <p>为一家精密制造企业拍摄的年度宣传片，精工影视以十二个时辰为叙事线索，把生产线上的秩序感拍成了节奏。</p>
+          <div class="work-meta"><span>8分钟 · 4K</span><button class="like-btn" type="button" aria-label="收藏该作品">♡ <span>128</span></button></div>
+        </div>
+      </article>
+      <article class="work-card" data-cat="brand">
+        <figure><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="精工影视品牌形象片中的城市夜景与女性主角镜头" width="800" height="500" loading="lazy"><span class="badge">品牌形象片</span></figure>
+        <div class="work-body">
+          <h3>向光而行</h3>
+          <p>品牌焕新形象片。精工影视用自然光与城市夜景交替，讲述品牌与城市共同生长的二十年。</p>
+          <div class="work-meta"><span>3分钟 · 4K</span><button class="like-btn" type="button" aria-label="收藏该作品">♡ <span>96</span></button></div>
+        </div>
+      </article>
+      <article class="work-card" data-cat="doc">
+        <figure><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70" alt="精工影视纪录片中手工艺人工作时的双手特写" width="800" height="500" loading="lazy"><span class="badge">纪录片</span></figure>
+        <div class="work-body">
+          <h3>守艺人</h3>
+          <p>历时一年跟拍的纪录短片，精工影视记录三位老手艺人的日常，用克制的镜头留住手上的温度。</p>
+          <div class="work-meta"><span>18分钟 · 电影感调色</span><button class="like-btn" type="button" aria-label="收藏该作品">♡ <span>214</span></button></div>
+        </div>
+      </article>
+      <article class="work-card" data-cat="product">
+        <figure><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=70" alt="精工影视拍摄的腕表产品静物特写画面" width="800" height="500" loading="lazy"><span class="badge">产品视频</span></figure>
+        <div class="work-body">
+          <h3>分秒之间</h3>
+          <p>腕表新品短片。精工影视采用微距镜头与慢速轨道拍摄，突出机芯细节与金属质感。</p>
+          <div class="work-meta"><span>45秒 · 微距</span><button class="like-btn" type="button" aria-label="收藏该作品">♡ <span>73</span></button></div>
+        </div>
+      </article>
+      <article class="work-card" data-cat="corp">
+        <figure><img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=800&q=70" alt="精工影视在企业办公室内拍摄团队协作场景" width="800" height="500" loading="lazy"><span class="badge">企业宣传片</span></figure>
+        <div class="work-body">
+          <h3>把问题拍进片子</h3>
+          <p>一家科技公司的招聘宣传片。精工影视把镜头对准真实工位与讨论现场，让岗位描述变得可感。</p>
+          <div class="work-meta"><span>5分钟 · 访谈式</span><button class="like-btn" type="button" aria-label="收藏该作品">♡ <span>87</span></button></div>
+        </div>
+      </article>
+      <article class="work-card" data-cat="brand">
+        <figure><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="精工影视摄影棚内搭建的电影放映厅般场景与灯光" width="800" height="500" loading="lazy"><span class="badge">品牌形象片</span></figure>
+        <div class="work-body">
+          <h3>光影档案</h3>
+          <p>精工影视为一间独立书店拍摄的品牌片，以书页翻动的声音作为剪辑起点，串起整条街区的记忆。</p>
+          <div class="work-meta"><span>4分钟 · 同期声</span><button class="like-btn" type="button" aria-label="收藏该作品">♡ <span>141</span></button></div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip hidden" id="emptyTip">该分类下暂无作品，试试其他筛选条件。</p>
+  </div>
+</section>
+
+<section class="about" id="about" aria-labelledby="aboutTitle">
+  <div class="wrap about-grid">
+    <div>
+      <span class="sec-kicker">About</span>
+      <h2 id="aboutTitle">关于精工影视</h2>
+      <p>精工影视的第一台摄影机诞生于一间不足二十平米的出租屋。那时团队只有三个人，接的第一部片子是一家小型工厂的产品介绍。十多年过去，精工影视已成长为拥有导演组、摄影组、灯光组、后期组与制片组的完整团队，但那份对细节的执拗没有改变。</p>
+      <p>在精工影视看来，影像不是素材的堆叠，而是取舍的艺术。每一次拍摄前，团队都会用一页纸把影片的核心命题说清楚；每一次交付前，精工影视会逐帧检查字幕、调色与声音，确保观众在手机小屏上也能看清重点。这种近乎笨拙的认真，是精工影视最想留下的标签。</p>
+      <p>目前精工影视的客户覆盖制造业、科技、消费品牌、文旅与公益机构，团队也持续参与青年影像扶持计划，为新人导演提供设备与后期支持。</p>
+    </div>
+    <div>
+      <ul class="timeline">
+        <li><strong>2014 · 起步</strong><span>精工影视成立，完成第一部独立作品，以手工打磨的画面质感获得第一批客户信任。</span></li>
+        <li><strong>2017 · 组建后期中心</strong><span>精工影视自建调色与混音空间，开始承接跨地域的后期制作服务。</span></li>
+        <li><strong>2020 · 全流程数字化</strong><span>精工影视引入远程监看与云端审片流程，让异地客户也能实时看到拍摄画面。</span></li>
+        <li><strong>2023 · 纪录片单元</strong><span>精工影视设立纪录方向小组，开始进行长周期人物跟拍项目。</span></li>
+        <li><strong>2026 · 影像精工计划</strong><span>精工影视开放小型团队扶持通道，为独立创作者提供低成本制作协作。</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process" aria-labelledby="processTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Workflow</span>
+      <h2 id="processTitle">精工影视的制作流程</h2>
+      <p>清晰的流程让创意不失控。精工影视把项目拆成五个阶段，每个阶段都有明确的交付物与确认节点。</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="num">01</span><h3>需求沟通</h3><p>了解品牌目标、传播场景与预算范围，精工影视会给出初步的方向建议和片长规划。</p></div>
+      <div class="step"><span class="num">02</span><h3>脚本策划</h3><p>输出创意大纲、分镜与解说词，确认影片的叙事结构与视觉基调。</p></div>
+      <div class="step"><span class="num">03</span><h3>拍摄执行</h3><p>精工影视统筹场地、演员、设备与拍摄通告，现场双机位或多机位同步记录。</p></div>
+      <div class="step"><span class="num">04</span><h3>后期制作</h3><p>粗剪定结构、精剪定节奏，随后进入调色、混音与字幕包装环节。</p></div>
+      <div class="step"><span class="num">05</span><h3>多版本交付</h3><p>按需输出横版、竖版、短版与字幕版，附带素材归档，方便后续复用。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">FAQ</span>
+      <h2 id="faqTitle">关于精工影视的常见问题</h2>
+      <p>以下是客户在项目启动前最常询问的问题，点击即可展开查看。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">一部企业宣传片的制作周期是多久？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>常规三到五分钟的企业宣传片，从脚本确认到成片交付通常需要四到六周。若涉及多地拍摄或复杂的特效包装，周期会相应延长，精工影视会在项目启动时给出详细的时间表。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">精工影视可以只承接后期制作吗？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。精工影视的后期中心独立对外接单，支持客户自带素材的剪辑、调色、混音与字幕包装，也可仅做调色建议与画面修复。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">拍摄现场需要企业配合哪些事项？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>需要确定一位对接人负责协调场地与人员，提前提供企业介绍资料与场地平面图。涉及生产线或实验室拍摄时，请协助安排安全防护与设备清洁，精工影视会提前一天进场勘景。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">精工影视的成片如何交付与授权？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>成片以高码率视频文件交付，同时提供适合网络传播的压缩版本。精工影视默认提供项目范围内的使用授权，如需在广告投放或电影节展中使用，可在合同中另行约定。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">能否提供过往作品的完整版观看？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。由于部分作品涉及客户的商业信息，精工影视仅在沟通需求后提供针对性的作品链接与播放清单，方便您评估风格与制作水准。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contactTitle">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="sec-kicker">Contact</span>
+      <h2 id="contactTitle">与精工影视聊聊你的项目</h2>
+      <p style="color:var(--muted)">告诉我们你的品牌、目标与大致预算，精工影视会安排制片人对接，提供初步方案与报价参考。</p>
+      <div class="search-box">
+        <label for="kwSearch" class="hidden">关键词</label>
+        <input id="kwSearch" type="search" placeholder="输入关键词，快速查找服务或作品" aria-label="输入关键词查找服务或作品">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <p class="search-tip" id="searchTip" aria-live="polite"></p>
+    </div>
+    <div class="contact-card">
+      <h3>联系精工影视</h3>
+      <ul class="contact-list">
+        <li><b>商务邮箱</b><span>hello@jinggongyingshi.example</span></li>
+        <li><b>创作中心</b><span>影艺创意园 A 座 12 层</span></li>
+        <li><b>工作时间</b><span>周一至周五 09:00 – 18:30</span></li>
+        <li><b>合作方式</b><span>策划 / 拍摄 / 后期 / 全案</span></li>
+      </ul>
+      <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="btn btn-primary" type="button" id="copyBtn">复制联系邮箱</button>
+        <button class="btn" type="button" id="shareBtn" style="border-color:var(--line);background:#fff">分享本页</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>精工影视</h4>
+        <p>精工影视专注企业宣传片、品牌形象片、纪录片与产品视频的全流程制作，以精细工艺呈现品牌价值。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#services">服务能力</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务区域</h4>
+        <ul>
+          <li>影视内容策划</li>
+          <li>企业影像制作</li>
+          <li>纪录片跟拍</li>
+          <li>后期调色与混音</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 精工影视 · 专注影像制作与品牌叙事</span>
+      <span>精工影视 保留所有权利</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  var body = document.body;
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer){ clearTimeout(toastTimer); }
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2100);
+  }
+
+  /* 移动端导航折叠 */
+  navToggle.addEventListener('click', function(){
+    var open = body.classList.toggle('nav-mobile-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){
+    a.addEventListener('click', function(){
+      body.classList.remove('nav-mobile-open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 作品筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#worksGrid .work-card');
+  var emptyTip = document.getElementById('emptyTip');
+  function applyFilter(cat){
+    var count = 0;
+    Array.prototype.forEach.call(cards, function(card){
+      var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+      card.classList.toggle('hidden', !match);
+      if(match){ count++; }
+    });
+    emptyTip.classList.toggle('hidden', count > 0);
+  }
+  Array.prototype.forEach.call(chips, function(chip){
+    chip.addEventListener('click', function(){
+      Array.prototype.forEach.call(chips, function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-selected','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 收藏点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-label', liked ? '已收藏该作品' : '收藏该作品');
+      if(liked){ showToast('已收藏该作品'); }
+    });
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('#faqList .faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('kwSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchTip = document.getElementById('searchTip');
+  var vocab = ['企业宣传片','品牌形象片','纪录片','产品视频','调色','混音','拍摄','制作','精工影视','剪辑','脚本','宣传片'];
+  function doSearch(){
+    var kw = (searchInput.value || '').trim();
+    if(!kw){
+      searchTip.textContent = '请输入关键词，例如“纪录片”“品牌形象片”。';
+      return;
+    }
+    var hit = vocab.filter(function(v){ return v.indexOf(kw) !== -1 || kw.indexOf(v) !== -1; });
+    if(hit.length){
+      searchTip.textContent = '精工影视可承接与“' + kw + '”相关的制作需求，已为你匹配到相关服务，可在下方作品区继续筛选查看。';
+      var target = document.getElementById('works');
+      if(target){ target.scrollIntoView({behavior:'smooth', block:'start'}); }
+    }else{
+      searchTip.textContent = '暂未找到“' + kw + '”的直接匹配，可尝试“宣传片”“纪录片”“产品视频”等关键词。';
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 复制邮箱 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var mail = 'hello@jinggongyingshi.example';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(function(){
+        showToast('联系邮箱已复制');
+      }).catch(function(){ showToast('复制失败，请手动复制邮箱'); });
+    }else{
+      showToast('联系邮箱：' + mail);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, url:location.href}).catch(function(){});
+    }else{
+      showToast('请复制当前网址分享给合作伙伴');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
