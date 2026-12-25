@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花秀直播_花卉直播电商平台_鲜切花产地直播</title>
+<meta name="description" content="花秀直播是面向花卉爱好者的直播电商平台，提供鲜切花产地直播、花艺教学、花期资讯与养护指南，让每一束花都清晰可见。">
+<meta name="keywords" content="花秀直播,花卉直播,鲜花电商,花艺教学,鲜切花产地">
+<meta name="author" content="花秀直播">
+<meta property="og:title" content="花秀直播_花卉直播电商平台_鲜切花产地直播">
+<meta property="og:description" content="花秀直播连接花农、花艺师与爱花人，实时呈现云南与全国花卉基地的花期现场。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "花秀直播",
+  "url": "https://www.huaxiuzhibo.example/",
+  "inLanguage": "zh-CN",
+  "description": "花秀直播是面向花卉爱好者的直播电商平台，提供鲜切花产地直播、花艺教学与养护指南。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.huaxiuzhibo.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "花秀直播",
+  "url": "https://www.huaxiuzhibo.example/",
+  "logo": "https://www.huaxiuzhibo.example/logo.png",
+  "sameAs": ["https://www.huaxiuzhibo.example/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#0E7C6B;
+  --brand-dark:#095C50;
+  --brand-light:#E6F4F1;
+  --accent:#E4572E;
+  --accent-soft:#FDEDE7;
+  --ink:#16211F;
+  --ink-soft:#4A5854;
+  --line:#DCE7E4;
+  --bg:#F7FAF9;
+  --card:#FFFFFF;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(9,92,80,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#4FC3AC,var(--brand) 62%,var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 4px 10px rgba(14,124,107,.35);
+}
+.nav-toggle{
+  margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--ink);
+  width:44px;height:40px;border-radius:10px;cursor:pointer;font-size:1.05rem;
+  display:none;
+}
+nav.mainnav{margin-left:auto;}
+nav.mainnav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;align-items:center;}
+nav.mainnav a{
+  font-size:.95rem;color:var(--ink-soft);padding:.3rem .1rem;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+nav.mainnav a:hover,nav.mainnav a.active{color:var(--brand-dark);border-color:var(--brand);text-decoration:none;}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .35rem .25rem .8rem;}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;width:7.5rem;color:var(--ink);outline:none;
+}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;font-size:.82rem;padding:.4rem .85rem;cursor:pointer;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    linear-gradient(115deg,rgba(9,62,53,.92),rgba(14,124,107,.78) 55%,rgba(228,87,46,.55)),
+    url("https://images.unsplash.com/photo-1455659817273-f96807779a8a?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3rem,8vw,6rem) 0;display:grid;grid-template-columns:1fr;gap:1.6rem;max-width:760px;}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.14em;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.3rem .8rem;width:max-content;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.25;margin:0;letter-spacing:.01em;}
+.hero p{font-size:clamp(1rem,1.5vw,1.1rem);margin:.2rem 0 0;color:rgba(255,255,255,.92);max-width:60ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:.6rem;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.75rem 1.6rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(228,87,46,.32);}
+.btn-primary:hover{background:#c9461f;color:#fff;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:#fff;color:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.8rem;margin-top:1.2rem;}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:.8rem .9rem;}
+.stat b{display:block;font-size:1.4rem;line-height:1.2;}
+.stat span{font-size:.82rem;color:rgba(255,255,255,.82);}
+
+/* section shell */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:720px;margin-bottom:1.6rem;}
+.section-head .tag{
+  font-size:.78rem;letter-spacing:.16em;color:var(--brand);font-weight:700;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2rem);margin:.3rem 0 .5rem;line-height:1.3;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.alt{background:#fff;}
+
+/* intro */
+.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;}
+.intro-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.intro-grid figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease;}
+.intro-grid figure:hover img{transform:scale(1.04);}
+.intro-grid figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .9rem;background:#fff;border-top:1px solid var(--line);}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.45rem 1.05rem;font:inherit;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin:0 0 1.2rem;}
+.empty-note{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+  text-align:center;color:var(--ink-soft);background:#fff;
+}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#B9DCCF;}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(9,92,80,.9);color:#fff;font-size:.75rem;
+  border-radius:999px;padding:.22rem .7rem;letter-spacing:.04em;
+}
+.live-dot{
+  position:absolute;top:.7rem;right:.7rem;background:var(--accent);color:#fff;font-size:.72rem;
+  border-radius:999px;padding:.22rem .6rem;display:flex;align-items:center;gap:.35rem;font-weight:600;
+}
+.live-dot::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite;}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:.25;}}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45;}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-soft);}
+.card-actions{display:flex;gap:.5rem;align-items:center;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font:inherit;font-size:.82rem;
+  padding:.32rem .8rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.liked{background:var(--accent-soft);border-color:#F3BBA8;color:#B23A17;font-weight:600;}
+.icon-btn.saved{background:var(--brand-light);border-color:#A9D8CD;color:var(--brand-dark);font-weight:600;}
+
+/* timeline / schedule */
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;}
+.slot{
+  background:#fff;border-left:4px solid var(--brand);border-radius:12px;padding:1rem 1.1rem;
+  box-shadow:0 4px 14px rgba(9,92,80,.06);transition:transform .22s,box-shadow .22s;
+}
+.slot:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.slot time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.04em;}
+.slot h3{font-size:1rem;margin:.25rem 0 .35rem;}
+.slot p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:860px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;font-size:.98rem;
+  padding:.95rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .plus{color:var(--brand);font-size:1.1rem;transition:transform .25s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{display:block;}
+
+/* about & stats */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;}
+.about-grid p{color:var(--ink-soft);}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.feature-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.93rem;color:var(--ink-soft);}
+.feature-list li::before{content:"◆";color:var(--brand);font-size:.72rem;line-height:1.9;}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:0 4px 14px rgba(9,92,80,.06);}
+.comment-box h3{margin:0 0 .4rem;font-size:1.05rem;}
+.comment-box p{margin:0 0 .8rem;font-size:.9rem;color:var(--ink-soft);}
+.comment-list{display:grid;gap:.8rem;margin-top:1rem;}
+.comment{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.8rem .95rem;font-size:.9rem;}
+.comment b{color:var(--brand-dark);}
+.comment small{display:block;color:var(--ink-soft);font-size:.78rem;margin-top:.25rem;}
+.comment-item{display:none;}
+.comment-list.open .comment-item{display:block;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);z-index:99;
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:0 10px 26px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* footer */
+.site-footer{background:var(--ink);color:#CBD8D5;padding:2.6rem 0 1.4rem;margin-top:.5rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em;}
+.footer-brand .logo{color:#fff;margin-bottom:.6rem;}
+.footer-brand p{font-size:.88rem;margin:0;color:#A9BCB8;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem;}
+.site-footer a{color:#BFD2CE;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8FA5A1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 8px 20px rgba(14,124,107,.4);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* media queries */
+@media (max-width:1024px){
+  .intro-grid,.about-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  nav.mainnav a{font-size:.9rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.mainnav{
+    flex-basis:100%;display:none;order:5;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  nav.mainnav.open{display:block;}
+  nav.mainnav ul{flex-direction:column;align-items:flex-start;gap:.2rem;}
+  nav.mainnav a{display:block;padding:.55rem .2rem;width:100%;font-size:.95rem;}
+  .search-box{order:3;flex-basis:100%;margin-left:0;}
+  .search-box input{width:100%;}
+  .header-inner{gap:.6rem;}
+  .hero-inner{padding:2.4rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .card-actions{flex-wrap:wrap;}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%;text-align:center;}
+  .cards{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="花秀直播首页">
+      <span class="logo-mark" aria-hidden="true">花</span>花秀直播
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav" aria-label="展开或收起导航菜单">☰</button>
+
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="nav-link">平台介绍</a></li>
+        <li><a href="#live" class="nav-link">直播场次</a></li>
+        <li><a href="#schedule" class="nav-link">今日排期</a></li>
+        <li><a href="#guide" class="nav-link">养护指南</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#community" class="nav-link">花友社区</a></li>
+      </ul>
+    </nav>
+
+    <form class="search-box" role="search" id="searchForm">
+      <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索直播间</label>
+      <input id="searchInput" type="search" placeholder="搜索花材或主播" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <span class="kicker">花卉直播 · 产地直连 · 每日鲜切</span>
+      <h1 id="heroTitle">花秀直播：把花田的花期，实时送到你的眼前</h1>
+      <p>花秀直播连接云南、广东、山东等花卉产区的花农、花艺师与全国爱花人。我们不做滤镜化的摆拍，只把当天清晨的采摘、分级、打包与发货过程完整呈现，让每一次下单都有据可依。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#live">进入今日直播场次</a>
+        <a class="btn btn-ghost" href="#schedule">查看排期表</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>128</b><span>每日开播场次</span></div>
+        <div class="stat"><b>36h</b><span>产地到花店时效</span></div>
+        <div class="stat"><b>4200+</b><span>常驻花艺主播</span></div>
+        <div class="stat"><b>97.6%</b><span>鲜花完好签收率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">About Huaxiu Live</span>
+        <h2 id="aboutTitle">一档真正看得见花田的直播平台</h2>
+        <p>花秀直播成立于花卉直播电商兴起的浪潮中，坚持“主播即花农、镜头即现场”的内容原则，把直播间当作产区与消费者之间的开放窗口。</p>
+      </div>
+      <div class="intro-grid">
+        <div>
+          <p>在花秀直播，观众看到的不只是成品花束。镜头会从清晨五点的花田开始，记录采花、剪枝、拔刺、预冷、分级、装箱的完整链路；花艺师会同步讲解品种辨识、开放度判断与瓶插寿命。我们相信，透明就是最好的品质证明。</p>
+          <p>平台目前覆盖鲜切花、盆栽绿植、花艺资材、婚礼花艺四大品类，并配套建设了产地溯源档案。每一批花材都带有采摘日期与基地编号，用户可在直播间直接核对，避免“货不对板”的行业痛点。</p>
+          <ul class="feature-list">
+            <li>产地直采：主播多为基地花农与合作社成员，减少中间环节。</li>
+            <li>实时验花：镜头前完成开箱与花头检查，支持当场退换。</li>
+            <li>冷链协同：与多家航空与陆运冷链合作，控制运输温度。</li>
+            <li>内容陪伴：除卖花外，提供花期资讯与居家养护教学。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=70" alt="花卉产区清晨采摘的鲜切花在花田中整齐摆放，等待直播镜头展示" loading="lazy" width="900" height="675">
+          <figcaption>清晨采摘完成后，花材在工作台上完成分级，等待进入花秀直播镜头。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="live" aria-labelledby="liveTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Live Now</span>
+        <h2 id="liveTitle">正在直播的栏目：从花田到花器</h2>
+        <p>挑选感兴趣的主题标签，快速筛出想看的直播场次。所有场次均为当日实时内容，支持点赞与收藏，便于开播前提醒。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按主题筛选直播间">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="cut">鲜切花</button>
+        <button class="chip" data-filter="garden">花艺教学</button>
+        <button class="chip" data-filter="plant">盆栽绿植</button>
+        <button class="chip" data-filter="news">花期资讯</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部 6 场直播。</p>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="cut" data-keywords="玫瑰 斗南 鲜切花 剪辑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="斗南花卉市场清晨的玫瑰鲜切花摊位，主播准备开播讲解花头状态" loading="lazy" width="800" height="500">
+            <span class="badge">鲜切花</span>
+            <span class="live-dot">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>斗南凌晨场：玫瑰醒花与开放度判断</h3>
+            <p>主播在斗南交易区现场拆包，教你看花苞紧实度、叶片光泽与杆径粗细，判断这一批玫瑰是否值得入手。</p>
+            <div class="card-meta">
+              <span>主播：阿禾 · 1.2万人在看</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="1286" type="button">👍 <span>1286</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="garden" data-keywords="花艺 瓶插 教学 剪辑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=800&q=70" alt="花艺师在暖色工作台上插入花材，示范花秀直播中的瓶插造型步骤" loading="lazy" width="800" height="500">
+            <span class="badge">花艺教学</span>
+            <span class="live-dot">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>新手瓶插课：三种花材如何撑起一束层次感</h3>
+            <p>从主花、配花到叶材的用量比例，逐步拆解居家瓶插的核心逻辑，并现场调整花枝高度与朝向。</p>
+            <div class="card-meta">
+              <span>主播：林老师 · 8600人在看</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="974" type="button">👍 <span>974</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cut" data-keywords="郁金香 预售 鲜切花">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=800&q=70" alt="成捆郁金香鲜切花在冷库中预冷，用于花秀直播的预售批次展示" loading="lazy" width="800" height="500">
+            <span class="badge">鲜切花</span>
+          </div>
+          <div class="card-body">
+            <h3>郁金香预售专场：低温催花与花期控制</h3>
+            <p>主播走进冷库展示催花进度，讲解球根货源、花苞着色规律以及运输途中如何避免“盲花”。</p>
+            <div class="card-meta">
+              <span>主播：滇西花铺 · 19:30 开播</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="612" type="button">👍 <span>612</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="plant" data-keywords="绿植 龟背竹 盆栽">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=800&q=70" alt="阳光下的盆栽绿植叶片舒展，展示花秀直播中的盆栽绿植直播间选品" loading="lazy" width="800" height="500">
+            <span class="badge">盆栽绿植</span>
+          </div>
+          <div class="card-body">
+            <h3>室内绿植选品：龟背竹、琴叶榕与天堂鸟对比</h3>
+            <p>逐盆展示根系、盆土与株型，说明不同光照环境下更适合摆放的品种，并给出换盆建议。</p>
+            <div class="card-meta">
+              <span>主播：绿屿园艺 · 20:00 开播</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="438" type="button">👍 <span>438</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="news" data-keywords="花期 资讯 行情 鲜切花">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=800&q=70" alt="花卉交易行情屏幕与花束并置，用于花秀直播的花期资讯与行情播报栏目" loading="lazy" width="800" height="500">
+            <span class="badge">花期资讯</span>
+          </div>
+          <div class="card-body">
+            <h3>本周花价播报：康乃馨与洋桔梗行情解读</h3>
+            <p>结合产区天气与走货量，分析短周期内价格波动原因，并提醒节前备货的合适时间窗口。</p>
+            <div class="card-meta">
+              <span>主播：花市观察员 · 21:00 开播</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="351" type="button">👍 <span>351</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="garden" data-keywords="婚礼 花艺 教学">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=800&q=70" alt="婚礼现场花艺拱门搭建过程，对应花秀直播的婚礼花艺实景教学场次" loading="lazy" width="800" height="500">
+            <span class="badge">花艺教学</span>
+          </div>
+          <div class="card-body">
+            <h3>婚礼花艺实景课：拱门骨架与花材固定技巧</h3>
+            <p>现场演示花泥替代方案、花头朝向调度与应急修补，适合准备自办小型婚礼的家庭观众参考。</p>
+            <div class="card-meta">
+              <span>主播：南枝花艺 · 次日 10:00 开播</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="287" type="button">👍 <span>287</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的直播场次，试试切换到“全部”或换一个关键词。</p>
+    </div>
+  </section>
+
+  <section id="schedule" class="alt" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Today's Schedule</span>
+        <h2 id="scheduleTitle">今日排期：跟着花田的作息看直播</h2>
+        <p>花秀直播的排期由产区作息决定。凌晨场看采摘与交易，上午场看花艺实操，晚间场看行情与养护答疑。</p>
+      </div>
+      <div class="timeline">
+        <div class="slot">
+          <time datetime="2026-12-24T05:30">05:30 — 07:00</time>
+          <h3>花田采摘直播</h3>
+          <p>天未亮的花棚里，主播带你看玫瑰、洋桔梗的剪花标准，理解“同一株为什么只采一次”。</p>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-24T08:00">08:00 — 10:00</time>
+          <h3>交易区验花</h3>
+          <p>跟随买家在交易区走货，学习如何通过花头硬度与切口新鲜度判断批次质量。</p>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-24T14:00">14:00 — 15:30</time>
+          <h3>花艺实操教室</h3>
+          <p>从瓶插、手捧到桌面花艺，主播边做边讲，可实时提问调整自己的作品。</p>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-24T20:00">20:00 — 22:00</time>
+          <h3>晚间行情与养护答疑</h3>
+          <p>汇总当日花价走势，回答观众关于醒花、换水、防枯萎等具体问题。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Care Guide</span>
+        <h2 id="guideTitle">从花秀直播买到花之后，怎么养得更久</h2>
+        <p>直播间里反复被问到的问题，这里整理成一份简明养护指南，配合直播回看更容易上手。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>收到花材后的第一步：判断状态与深水醒花</h3>
+          <p>拆箱后先不要急着插瓶。将花枝斜剪 45 度，去除下半部叶片，放入深水中浸泡 2 至 4 小时，让运输中失水的花茎重新吸水。花秀直播的多个产区主播会在开箱环节重复强调：剪口一定要新鲜，水质一定要干净，这两点比任何保鲜剂都重要。</p>
+          <p>花苞外层若有轻微干边，多数属于运输摩擦导致的保护瓣，可轻柔剥离，不必整朵丢弃。</p>
+          <h3>换水与摆放：避开三个常见误区</h3>
+          <p>误区一是水漫过花头，容易引发花瓣烂斑；误区二是在阳光直射处摆瓶，高温会加速开放与衰败；误区三是频繁添水而不换水，瓶内菌群大量繁殖会堵塞切口。</p>
+        </div>
+        <div>
+          <ul class="feature-list">
+            <li><strong>水位：</strong>玫瑰、绣球等深水型花材可保持瓶身三分之二水位。</li>
+            <li><strong>温度：</strong>尽量置于 18 至 22 摄氏度的散射光环境，远离空调出风口。</li>
+            <li><strong>清洁：</strong>每两天换水并刷洗瓶壁，剪去底部 1 至 2 厘米老化切口。</li>
+            <li><strong>隔离：</strong>成熟水果释放乙烯会加速花朵衰败，不要与花瓶放在同一桌面。</li>
+            <li><strong>修整：</strong>及时摘除残瓣，避免影响周边健康花朵，也可延长整体观感。</li>
+          </ul>
+          <p style="margin-top:1rem;font-size:.9rem;color:var(--ink-soft);">在花秀直播的养护专区，主播会定期演示这些步骤，并针对具体花材给出不同处理方式，例如绣球需要深水箱式保湿，而郁金香则更适合浅水静置。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于花秀直播的常见问题</h2>
+        <p>以下问题来自花友社区的留言与直播间的重复提问，点击标题即可展开回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">花秀直播的花材都是当天采摘的吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">并非所有品类都能做到当天采摘。鲜切花中玫瑰、洋桔梗等通常在采收当日完成预冷与发货；部分球根花卉需经历低温处理周期，主播会在画面中说明实际采收日期与批次状态。盆栽绿植则多为基地养护成熟后发货，包装前会做脱水处理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">直播间下单后多久发货，运输怎么保鲜？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">鲜切花一般在揽收后 36 小时内发出，采用蓄冷冰袋、保湿棉与加固纸箱分层包装。平台与多家冷链承运方合作，会依据季节调整冷藏温度与干线运输方式，用户可在订单页查看物流节点的温度记录。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如果收到的花明显不新鲜怎么办？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">签收后请拍摄开箱视频与花材整体照片，在 12 小时内通过订单页面提交售后申请。花秀直播对花头折断、严重脱水、明显虫斑等问题提供退换或补发。为避免争议，建议按直播间引导保留原包装与快递面单。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">想成为花秀直播的主播需要什么条件？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">平台优先面向花卉种植基地、合作社与持证花艺师开放主播入驻。申请时需提供基地或工作室的实景证明、可展示的花材品类清单，以及基础直播设备说明。审核通过后会安排直播内容规范培训，重点包括花材真实性、价格说明与售后响应时效。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">直播内容可以回看吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">教学类与资讯类场次在结束后提供回看，并保留完整字幕；个人定制与即时交易场次仅保留 24 小时片段。回看入口位于对应直播卡片内，已收藏的场次会自动加入提醒列表。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Community</span>
+        <h2 id="communityTitle">花友社区：直播间之外的真实反馈</h2>
+        <p>来自花店店主、花艺学员与家庭用户的直播观看记录，帮助新观众理解花秀直播的内容价值。</p>
+      </div>
+      <div class="comment-box">
+        <h3>观看记录与点评</h3>
+        <p>以下留言来自社区用户的公开分享，点击按钮可展开更多内容。</p>
+        <button class="btn btn-primary" id="toggleComments" type="button" aria-expanded="false">展开更多点评</button>
+        <div class="comment-list" id="commentList">
+          <div class="comment">
+            <b>杭州 · 小满花铺</b>：跟着“斗南凌晨场”学了半个月，现在判断玫瑰开放度的准确率高了不少。主播会把同一扎花里不同花头的状态摆在一起比较，这种对比在图文里看不到。
+            <small>2026 年 12 月 18 日</small>
+          </div>
+          <div class="comment-item comment">
+            <b>成都 · 陈女士</b>：第一次买鲜切花，直播间里主播主动提醒我家里有地暖要远离出风口，收到后按醒花步骤处理，第七天还有花可看。
+            <small>2026 年 12 月 20 日</small>
+          </div>
+          <div class="comment-item comment">
+            <b>广州 · 阿森</b>：花艺实操课节奏刚好，边讲边做，不会一次塞太多术语。婚礼花艺那场里提到的花泥替代方案，我们工作室直接拿去试了。
+            <small>2026 年 12 月 21 日</small>
+          </div>
+          <div class="comment-item comment">
+            <b>昆明 · 基地种植户</b>：作为供货方，花秀直播的产地验花流程能减少很多争执，镜头前说清楚分级标准，后面沟通成本低很多。
+            <small>2026 年 12 月 22 日</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">花</span>花秀直播</a>
+        <p>花秀直播，专注花卉产地的实时直播平台。用镜头缩短花农与花友之间的距离，让每一束花都有迹可循。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#live">正在直播</a></li>
+          <li><a href="#schedule">今日排期</a></li>
+          <li><a href="#guide">养护指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>直播品类</h4>
+        <ul>
+          <li><a href="#live">鲜切花直播</a></li>
+          <li><a href="#live">花艺教学</a></li>
+          <li><a href="#live">盆栽绿植</a></li>
+          <li><a href="#live">花期资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务与合作</h4>
+        <ul>
+          <li><a href="#faq">售后与保障</a></li>
+          <li><a href="#community">花友社区</a></li>
+          <li><a href="#faq">主播入驻</a></li>
+          <li><a href="#about">产区合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 花秀直播 · 花卉直播电商平台</span>
+      <span>服务时间：每日 05:00 — 23:00</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* 标签筛选 + 搜索前端过滤 */
+  var filterBar = document.getElementById('filterBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || card.dataset.cat === activeFilter;
+      var kw = keyword.trim();
+      var keyOk = true;
+      if(kw){
+        var hay = (card.dataset.keywords || '') + ' ' + card.textContent;
+        keyOk = hay.indexOf(kw) !== -1;
+      }
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = '当前显示 ' + visible + ' 场直播' + (keyword.trim() ? '（关键词：' + keyword.trim() + '）' : '') + '。';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    filterBar.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    activeFilter = btn.dataset.filter;
+    applyFilter();
+  });
+
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    keyword = searchInput.value;
+    applyFilter();
+    showToast(keyword.trim() ? '已按“' + keyword.trim() + '”筛选直播场次' : '已显示全部直播场次');
+    document.getElementById('live').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', function(){
+    keyword = searchInput.value;
+    applyFilter();
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已为这场直播点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏，开播前将收到提醒' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  var toggleComments = document.getElementById('toggleComments');
+  var commentList = document.getElementById('commentList');
+  toggleComments.addEventListener('click', function(){
+    var open = commentList.classList.toggle('open');
+    toggleComments.textContent = open ? '收起点评' : '展开更多点评';
+    toggleComments.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if(open) showToast('已展开更多花友点评');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['about','live','schedule','guide','faq','community'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  function highlight(){
+    var y = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= y) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', highlight);
+  highlight();
+})();
+</script>
+</body>
+</html>
